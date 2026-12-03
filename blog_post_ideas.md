@@ -144,6 +144,26 @@ teams whose designers work in Figma and whose specs live nowhere.
 
 ---
 
+## Other ideas
+
+### 14. Keep Dependabot alerts on for inactive repositories
+
+**Audience:** developers and DevOps engineers who manage a GitHub organisation.
+**Description:** From 8 December 2026 GitHub turns off Dependabot alerts on repositories with no activity in
+the past year, and quiet repositories often still run in production. The post shows how to find the affected
+repositories and keep their alerts on with enforced security configurations, including the "Not set" value
+that keeps enforcement from locking features off.
+**Material:** changelog https://blog.github.com/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories/ .
+Activity = push to any branch or tag, repository creation, or turning alerts on. Exemption = enforced security
+configuration with Dependabot alerts on. Features are Enabled, Disabled or Not set; enforcement ("Enforce for
+repository owners") locks only Enabled and Disabled. Separate public and private configurations, because
+Secret Protection and Code Security are paid on private repositories. Code scanning default setup on Not set,
+because it conflicts with advanced CodeQL workflows. Defaults cover only new repositories; transferred
+repositories need a manual attach. Dependabot does not scan archived repositories.
+**Status:** drafted (`paulisaris-blog-hugo/content/post/keep-dependabot-alerts-on-for-inactive-repositories.md`)
+
+---
+
 ## Suggested order if you want a series
 
 1 → 2 → 3 → 4 form a coherent "building an image annotation feature" series for developers.
