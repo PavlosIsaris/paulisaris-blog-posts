@@ -146,7 +146,7 @@ teams whose designers work in Figma and whose specs live nowhere.
 
 ## Other ideas
 
-### 14. Keep Dependabot alerts on for inactive repositories
+### 14. GitHub security configurations for public and private repositories
 
 **Audience:** developers and DevOps engineers who manage a GitHub organisation.
 **Description:** From 8 December 2026 GitHub turns off Dependabot alerts on repositories with no activity in
@@ -160,7 +160,7 @@ repository owners") locks only Enabled and Disabled. Separate public and private
 Secret Protection and Code Security are paid on private repositories. Code scanning default setup on Not set,
 because it conflicts with advanced CodeQL workflows. Defaults cover only new repositories; transferred
 repositories need a manual attach. Dependabot does not scan archived repositories.
-**Status:** drafted (`paulisaris-blog-hugo/content/post/keep-dependabot-alerts-on-for-inactive-repositories.md`)
+**Status:** published (`paulisaris-blog-hugo/content/post/github-security-configurations-for-public-and-private-repositories.md`)
 
 ---
 
