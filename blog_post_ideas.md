@@ -146,21 +146,11 @@ teams whose designers work in Figma and whose specs live nowhere.
 
 ## Other ideas
 
-### 14. GitHub security configurations for public and private repositories
+### 14. Rust VS PHP: a quick overview for busy developers
 
-**Audience:** developers and DevOps engineers who manage a GitHub organisation.
-**Description:** From 8 December 2026 GitHub turns off Dependabot alerts on repositories with no activity in
-the past year, and quiet repositories often still run in production. The post shows how to find the affected
-repositories and keep their alerts on with enforced security configurations, including the "Not set" value
-that keeps enforcement from locking features off.
-**Material:** changelog https://blog.github.com/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories/ .
-Activity = push to any branch or tag, repository creation, or turning alerts on. Exemption = enforced security
-configuration with Dependabot alerts on. Features are Enabled, Disabled or Not set; enforcement ("Enforce for
-repository owners") locks only Enabled and Disabled. Separate public and private configurations, because
-Secret Protection and Code Security are paid on private repositories. Code scanning default setup on Not set,
-because it conflicts with advanced CodeQL workflows. Defaults cover only new repositories; transferred
-repositories need a manual attach. Dependabot does not scan archived repositories.
-**Status:** published (`paulisaris-blog-hugo/content/post/github-security-configurations-for-public-and-private-repositories.md`)
+**Audience:** Laravel/PHP developers curious about Rust who do not have time to learn a new language.
+**Description:** A comparison of Rust and PHP, focusing on their strengths and weaknesses for web development.
+**Material:** simple examples of both languages, highlighting differences in syntax, performance, and ecosystem. Package management, type safety, and concurrency models are presented.
 
 ---
 
